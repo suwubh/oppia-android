@@ -5,8 +5,9 @@ name: Comment Coverage Report
 # Controls when the action will run. Triggers the workflow  on pull request events
 # (opened, synchronize, reopened)
 
+# TEST ONLY: pull_request instead of pull_request_target (blocked by GitHub by default).
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 concurrency:
